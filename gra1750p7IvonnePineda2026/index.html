@@ -28,24 +28,29 @@
 		padding: 15px;
 		}
 	
+		body {
+        margin: 0;
+        font-family: 'Nunito', sans-serif;
+        }
+		
 		header{
 		color: white;
 		}
 		
 		nav {
-    background-color: #FFD520;
-    color: #0054A6;
-    text-align: center;
-    padding: 10px 0;
-    word-spacing: 15px;
-    font-family: 'peace_sansregular';
-    font-size: 35px;
+        background-color: #FFD520;
+        color: #0054A6;
+        text-align: center;
+        padding: 10px 0;
+        word-spacing: 15px;
+        font-family: 'peace_sansregular';
+        font-size: 35px;
         }
 		
 		nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 5px;		
+        list-style: none;
+        margin: 0;
+        padding: 5px;		
 		}
 		
 	    nav li {
@@ -53,62 +58,71 @@
         padding: 0 20px;
         }   
 		
+		nav li:hover {
+        color: #E30613;
+        cursor: pointer;
+        transition: 0.3s;
+        }
+		
 		.Trailer{
-     background-image: url("il_fullxfull.3366377299_j5fd.webp");
-background-size: auto 115%;
-background-position: right top -170px;
-			background-repeat: no-repeat;
-    background-color: white;
-    width: 100%;
-    min-height: 80vh;
-    position: relative;
+        background-image: url("il_fullxfull.3366377299_j5fd.webp");
+        background-size: auto 120%;
+        background-position: right top -200px;
+        background-repeat: no-repeat;
+        background-color: white;
+        width: 100%;
+        min-height: 65vh;
+        position: relative;
 		}
 		
-		.content {
-     position: absolute;
-      width: 45%;
-    top: 10%;
-    left: 3%;
-			
-}
-	.content iframe {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    border: none;
-}	
+	    .content {
+        position: absolute;
+        width: 45%;
+        top: 10%;
+        left: 3%;
+		}
 		
-		.synopsis {
-    background-color: #0054A6;
-    color: white;
-    width: 100%;
-    padding: 50px;
-    box-sizing: border-box;
-    text-align: center;
-}
-		.poster {
-    width: 25%;
-    height: auto;
-    display: inline-block;
-    vertical-align: middle;
-}
-		.synopsis-text {
-    width: 65%;
-    display: inline-block;
-    vertical-align: middle;
-    padding: 30px;
-    box-sizing: border-box;
-    text-align: left;
-			font-family: 'Nunito', sans-serif; }
+	   .content iframe {
+       width: 100%;
+       height: auto;
+       aspect-ratio: 16 / 9;
+       border: none;
+       }	
 		
-		.synopsis p {
+       .synopsis {
+       background-color: #0054A6;
+       color: white;
+       width: 100%;
+       padding: 40px 3%;
+       box-sizing: border-box;
+       text-align: left;
+       }
+
+       .poster {
+       width: 20%;
+       height: auto;
+       display: inline-block;
+       vertical-align: middle;
+       }
+
+     .synopsis-text {
+     width: 76%;
+     display: inline-block;
+     vertical-align: middle;
+     padding: 30px 30px 30px 70px;
+     box-sizing: border-box;
+     text-align: left;
+     font-family: 'Nunito', sans-serif;
+     }
+		
+	.synopsis p {
     font-family: 'Nunito', sans-serif;
     font-size: 25px;
     line-height: 1.6;
     font-weight: 400;
-    max-width: 850px;
-}
-		button {
+    }
+		
+	button {
     background-color: #E30613;
     color: white;
     font-family: 'peace_sansregular';
@@ -117,28 +131,34 @@ background-position: right top -170px;
     border: none;
     border-radius: 10px;
     cursor: pointer;
-}
+    }
 			
 		
-		h1 {
-     font-family: 'peace_sansregular';
+	h1 {
+    font-family: 'peace_sansregular';
     font-size: 60px;
     color: #FFD520;
     font-weight: normal;
-}
+    }
 		
+	.movie-details {
+    font-family: 'Nunito', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #FFD520;
+    margin-bottom: 20px;
+    }
 	
-		footer{
-		background-color: #FFD520;
-        color: #0054A6;
-		padding: 5px;
-	   font-family: "Nunito", sans-serif;
-	   font-weight: 800;
-	   text-align: center
-		}
+	footer{
+	background-color: #FFD520;
+    color: #0054A6;
+	padding: 5px;
+	font-family: "Nunito", sans-serif;
+	font-weight: 800;
+	text-align: center
+	}
 		
 	</style>
-	
 	
 	
 </head>
@@ -178,6 +198,10 @@ background-position: right top -170px;
     <div class="synopsis-text">
 
         <h1>Synopsis</h1>
+
+<div class="movie-details">
+    2010 | G | 1h 43min | Animation · Adventure
+</div>
 
         <p>As Andy prepares to leave for college, Woody, Buzz Lightyear, Jessie, and the rest of his beloved toys face an uncertain future. When an unexpected mix-up brings them to Sunnyside Daycare, they discover a world filled with new toys, new friends, and endless possibilities. However, their excitement quickly turns into a thrilling adventure as they realize that their new home is not what it seems. Together, they must overcome unexpected challenges and find their way back to Andy in a heartwarming story about friendship, loyalty, and growing up.</p>
 
